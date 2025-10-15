@@ -1,0 +1,25 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Runtime / sensitive data produced by the app
+data/
+example_data/
+test_data/
+outputs/
+
+# Private key files (pattern used by this repo)
+data/user_*.json
+example_data/*_key.json

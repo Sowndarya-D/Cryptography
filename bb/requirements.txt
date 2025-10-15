@@ -1,0 +1,7 @@
+# Blockchain and Cryptography based Communication System - Requirements
+
+# Core cryptography library
+cryptography>=41.0.0
+
+# For command-line interface
+argparse>=1.4.0
